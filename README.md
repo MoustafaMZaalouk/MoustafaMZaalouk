@@ -12,7 +12,7 @@ Based in Alexandria, Egypt. B.Sc. in Computer Science (Artificial Intelligence),
 
 An Arabic, offline-first OMR app for teachers: print a 20-question A4 answer sheet, photograph it on a phone, review every answer, then export the score as CSV. No account, no upload - the image is read inside the browser. Source and the honest trial numbers: [bubble-sheet-mobile](https://github.com/MoustafaMZaalouk/bubble-sheet-mobile).
 
-[![bubble-sheet app](https://raw.githubusercontent.com/MoustafaMZaalouk/bubble-sheet-mobile/main/docs/screenshots/detection.png)](https://moustafamzaalouk.github.io/bubble-sheet-mobile/)
+<a href="https://moustafamzaalouk.github.io/bubble-sheet-mobile/"><img src="https://raw.githubusercontent.com/MoustafaMZaalouk/bubble-sheet-mobile/main/docs/screenshots/detection.png" alt="Screenshot of the bubble-sheet app after reading a sheet" width="520"></a>
 
 ## English summary
 
