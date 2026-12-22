@@ -8,6 +8,12 @@ Tools used in the projects below, not certification or proficiency ratings.
 
 Based in Alexandria, Egypt. B.Sc. in Computer Science (Artificial Intelligence), Pharos University in Alexandria, 2025. Currently studying for a Master's in Data Science at Alexandria University.
 
+### Live tool: [Mobile bubble-sheet grader](https://moustafamzaalouk.github.io/bubble-sheet-mobile/)
+
+An Arabic, offline-first OMR app for teachers: print a 20-question A4 answer sheet, photograph it on a phone, review every answer, then export the score as CSV. No account, no upload - the image is read inside the browser. Source and the honest trial numbers: [bubble-sheet-mobile](https://github.com/MoustafaMZaalouk/bubble-sheet-mobile).
+
+[![bubble-sheet app](https://raw.githubusercontent.com/MoustafaMZaalouk/bubble-sheet-mobile/main/docs/screenshots/detection.png)](https://moustafamzaalouk.github.io/bubble-sheet-mobile/)
+
 ## English summary
 
 I build and study reproducible machine learning experiments in Python, with clear baselines, evaluation protocols and limitations. This portfolio includes real-data projects in NLP, computer vision, forecasting and probability calibration, alongside small educational labs and a freight-rate assessment project. It is not a record of production deployments or client work. AI assistance is disclosed in each project.
