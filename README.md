@@ -32,7 +32,7 @@ I build retrieval systems, evaluation harnesses and small on-device tools. I car
     <td valign="top">
       <a href="https://github.com/MoustafaMZaalouk/agent-audit-gates"><img src="assets/art-gate.svg" width="100%" alt="A tool call reaching an approval gate; refused calls are recorded, allowed calls continue"></a>
       <h3><a href="https://github.com/MoustafaMZaalouk/agent-audit-gates">agent-audit-gates</a></h3>
-      <p>A tool layer with an approval gate and a hash-chained audit trail. Every call goes through one registry and one policy, and a refused action is recorded and verifiable afterwards.</p>
+      <p>A tool layer with an approval gate and a hash-chained audit trail. Every call goes through one registry and one policy, and a refused action is recorded and verifiable afterwards. The 60-episode evaluation suite it runs is vendored from a collaborator's tree, and the README says so.</p>
       <p><code>tool calls</code> <code>audit trail</code> <code>CI</code></p>
     </td>
     <td valign="top">
@@ -58,6 +58,8 @@ I build retrieval systems, evaluation harnesses and small on-device tools. I car
     </td>
   </tr>
 </table>
+
+The five repositories in that grid are mine, built with AI assistance, which each README states.
 
 ## Arabic-first tools
 
@@ -155,6 +157,8 @@ Ten projects I built with my team, from chat apps and detectors to a cardiac ult
 </details>
 
 ## Recognition
+
+These are the TITAN team's results:
 
 - Presented TITAN Virtual Partner to Egypt's Prime Minister, Dr. Moustafa Madbouly, and the Minister of Communication, Dr. Amr Talaat
 - 2nd place, Intra-Africa AI Challenge, hosted at Pharos University
