@@ -1,65 +1,168 @@
-# Moustafa Zaalouk
+<img src="assets/hero-dark.svg" width="100%" alt="Moustafa Zaalouk, machine learning engineer in Alexandria. I build retrieval and evaluation systems, on-device tools and honest baselines.">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square)
+<p>
+  <a href="https://www.linkedin.com/in/moustafa-zaalouk-42b072234/"><img src="assets/gold-linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="mailto:mmkz912002@gmail.com"><img src="assets/gold-email.svg" height="36" alt="Email"></a>
+  <a href="https://github.com/MoustafaMZaalouk"><img src="assets/gold-github.svg" height="36" alt="GitHub"></a>
+</p>
 
-Tools used in the projects below, not certification or proficiency ratings.
+I'm a machine learning engineer in Alexandria, Egypt. I teach Python and data science at Descode Academy, and I'm doing a master's in Information Technology at Alexandria University.
 
-### Junior ML Engineer · Python · Reproducible evaluation
+I build retrieval systems, evaluation harnesses and small on-device tools. I care most about the part after the demo: honest baselines, leakage-free splits, and saying so when a model doesn't beat the simple thing.
 
-Based in Alexandria, Egypt. B.Sc. in Computer Science (Artificial Intelligence), Pharos University in Alexandria, 2025. Currently studying for a Master's in Data Science at Alexandria University.
+## Selected work
 
-### Live tool: [Mobile bubble-sheet grader](https://moustafamzaalouk.github.io/bubble-sheet-mobile/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://titan-71f62.web.app"><img src="assets/art-titan.svg" width="100%" alt="A figure projected above a small projector, with a voice waveform"></a>
+      <h3><a href="https://titan-71f62.web.app">TITAN Virtual Partner</a></h3>
+      <p>A holographic AI companion: a projected figure that talks, watches and answers. Built as our graduation project at Pharos with five teammates. I worked on the hardware and the computer vision.</p>
+      <p><code>computer vision</code> <code>hardware</code> <code>LLMs</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/arabic-rag-eval"><img src="assets/art-rag.svg" width="100%" alt="Ranked retrieval results for two systems, one of them winning"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/arabic-rag-eval">arabic-rag-eval</a></h3>
+      <p>Arabic retrieval evaluated properly: BM25 against a dense multilingual model, bootstrap confidence intervals, a chunking ablation and a written failure analysis.</p>
+      <p><code>RAG</code> <code>evaluation</code> <code>Arabic</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/agent-audit-gates"><img src="assets/art-gate.svg" width="100%" alt="A tool call reaching an approval gate; refused calls are recorded, allowed calls continue"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/agent-audit-gates">agent-audit-gates</a></h3>
+      <p>A tool layer with an approval gate and a hash-chained audit trail. Every call goes through one registry and one policy, and a refused action is recorded and verifiable afterwards.</p>
+      <p><code>tool calls</code> <code>audit trail</code> <code>CI</code></p>
+    </td>
+    <td valign="top">
+      <a href="https://moustafamzaalouk.github.io/bubble-sheet-mobile/"><img src="assets/art-sheet.svg" width="100%" alt="A photographed answer sheet being read bubble by bubble"></a>
+      <h3><a href="https://moustafamzaalouk.github.io/bubble-sheet-mobile/">bubble-sheet-mobile</a></h3>
+      <p>An Arabic bubble-sheet grader that runs on the phone: photo in, answers read on the device, a mandatory manual review, CSV out. No upload and no account.</p>
+      <p><code>computer vision</code> <code>offline</code> <code>education</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/ml1m-implicit-recsys"><img src="assets/art-recsys.svg" width="100%" alt="An interaction matrix feeding a ranked list of recommendations"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/ml1m-implicit-recsys">ml1m-implicit-recsys</a></h3>
+      <p>MovieLens 1M treated as implicit feedback: temporal per-user splits, full-catalog ranking, and popularity, KNN, ALS and two-tower baselines with a bias analysis.</p>
+      <p><code>recommenders</code> <code>PyTorch</code> <code>ranking</code></p>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/banking-intent-router"><img src="assets/art-intent.svg" width="100%" alt="A message routed to one of several intents, or abstained"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/banking-intent-router">banking-intent-router</a></h3>
+      <p>BANKING77 intent routing from TF-IDF up to a frozen MiniLM and a quantised ONNX model behind FastAPI, with abstention and one shared evaluation.</p>
+      <p><code>NLP</code> <code>ONNX</code> <code>FastAPI</code></p>
+    </td>
+  </tr>
+</table>
 
-An Arabic, offline-first OMR app for teachers: print a 20-question A4 answer sheet, photograph it on a phone, review every answer, then export the score as CSV. No account, no upload - the image is read inside the browser. Source and the honest trial numbers: [bubble-sheet-mobile](https://github.com/MoustafaMZaalouk/bubble-sheet-mobile).
+## Arabic-first tools
 
-<a href="https://moustafamzaalouk.github.io/bubble-sheet-mobile/"><img src="https://raw.githubusercontent.com/MoustafaMZaalouk/bubble-sheet-mobile/main/docs/screenshots/detection.png" alt="Screenshot of the bubble-sheet app after reading a sheet" width="520"></a>
+<img src="assets/art-arabic.svg" width="100%" alt="Arabic text flowing into a device that returns structured fields">
 
-## English summary
+Arabic is the default in what I build, not an afterthought. Text runs right to left, digits are parsed exactly, and the heavy work stays on the device.
 
-I build and study reproducible machine learning experiments in Python, with clear baselines, evaluation protocols and limitations. This portfolio includes real-data projects in NLP, computer vision, forecasting and probability calibration, alongside small educational labs and a freight-rate assessment project. It is not a record of production deployments or client work. AI assistance is disclosed in each project.
+| Project | What it does |
+| :-- | :-- |
+| [egyptian-id-card-reader](https://moustafamzaalouk.github.io/egyptian-id-card-reader/) | Reads an Egyptian national ID in the browser: the 14 digits parsed exactly, the printed fields OCR'd, Arabic and English, no server and no upload. |
+| [id-card-reader-android](https://github.com/MoustafaMZaalouk/id-card-reader-android) | The same reader as an Android app, fully offline, with a review step before anything is saved. |
+| [arabic-article-recommender](https://github.com/MoustafaMZaalouk/arabic-article-recommender) | Similar Arabic news articles from an AraBERT embedding against a TF-IDF baseline, scored P@1, P@3 and P@5 on a seeded SANAD sample. |
+| [car-head-launcher](https://github.com/MoustafaMZaalouk/car-head-launcher) | A lightweight Android head-unit launcher in Arabic and English, with a one-tap button for the CarPlay app already on the unit. |
 
-## Focus
+All of it is educational or personal code, with AI assistance disclosed in each README. No client work, and no production claims.
 
-- Applied machine learning and data preparation.
-- Baselines, error analysis and reproducible evaluation.
-- Real-data experiments with clear attribution, honest results and reproducible checks.
+## Built with Philopater Hany
 
-## Featured real-data projects
+<img src="assets/art-shared.svg" width="100%" alt="Two teams of nodes meeting in the middle">
 
-These AI-assisted projects use public datasets and report measured results, limitations and reproducible checks. They are research and engineering demonstrations, not production deployments.
+Ten projects I built with [Philopater Hany](https://github.com/FiloHany). The code lives on his account, so every link below goes to his repository.
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Drift Monitor + Retraining Pipeline](https://github.com/MoustafaMZaalouk/drift-monitor-retraining-pipeline) | Simulated stream replay, planted-drift alerts and delayed-label retraining, including regressions |
-| [BANKING77 Fine-Tune Ladder](https://github.com/MoustafaMZaalouk/banking77-finetune-ladder) | TF-IDF, frozen MiniLM, SetFit and full fine-tuning with shared evaluation and CPU cost reporting |
-| [MovieLens Implicit Recommender](https://github.com/MoustafaMZaalouk/ml1m-implicit-recsys) | Full-catalog ranking, per-user temporal splits, three-seed comparisons and popularity bias |
-| [Oxford Pet U-Net Segmentation](https://github.com/MoustafaMZaalouk/oxford-pet-unet-segmentation) | CPU-trained U-Net vs frozen-feature probe, bootstrap intervals and resumable training |
-| [Bike Demand Backtesting](https://github.com/MoustafaMZaalouk/bike-demand-backtesting) | Time-aware demand forecasting, baselines and prediction intervals |
-| [Purchase Intent Calibration](https://github.com/MoustafaMZaalouk/purchase-intent-calibration) | Temporal session-level evaluation, calibration and feature-availability limits |
-| [Banking Intent Router](https://github.com/MoustafaMZaalouk/banking-intent-router) | TF-IDF vs frozen MiniLM, quantized ONNX, FastAPI and confidence-based abstention |
-| [Bean Leaf Transfer Learning](https://github.com/MoustafaMZaalouk/bean-leaf-transfer-learning) | Frozen ResNet vs limited partial fine-tuning, uncertainty, error analysis and Grad-CAM |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/FiloHany/3D-Chat-Bot">3D-Chat-Bot</a></h3>
+      <p>A chat interface in 3D, built as a Next.js app with an LLM behind it.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/FiloHany/AI-Detector">AI-Detector</a></h3>
+      <p>Tells AI-written text from human writing with a BERT-based classifier.</p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/Attendance-system-with-Biometric-mobile-app">Attendance system</a></h3>
+      <p>A Flutter attendance app with fingerprint and face verification.</p>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/Chat-App-For-Beginners">Chat App</a></h3>
+      <p>A Flutter chat app on Firebase.</p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/CustomGPT">CustomGPT</a></h3>
+      <p>A custom GPT service: a Streamlit UI, an API and a mobile API over stored chats.</p>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/EDA_Agent">EDA Agent</a></h3>
+      <p>Ask a CSV questions in plain English and get statistics, charts and a written report.</p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/FromScratch_Gender_Recognition">Gender recognition from scratch</a></h3>
+      <p>Faces pulled out of video frames, then a CNN trained from scratch to label them.</p>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/Grad_Project">CardioVision</a></h3>
+      <p>Echocardiography analysis: segmentation, ejection fraction and a clinical report.</p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/HeartGuard-AI">HeartGuard-AI</a></h3>
+      <p>Heart disease risk from a random forest, with a Gradio app in front of it.</p>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/FiloHany/Smart-Home-System-ITI-Embedded-System-">Smart Home System</a></h3>
+      <p>An embedded smart home system in C, from the ITI embedded systems track.</p>
+    </td>
+  </tr>
+</table>
 
-## Educational project collection
+## Tools
 
-The projects below are new, small AI-assisted learning experiments. Each includes runnable Python, four tests, exact dependency versions, captured results, a chart and an explanation in Egyptian Arabic. They are not presented as past client work or production systems. Synthetic data and tiny authored examples are labeled explicitly.
+<img src="assets/art-tools.svg" width="100%" alt="The tools I work with, listed in full below">
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Wine Classification Lab](https://github.com/MoustafaMZaalouk/wine-classification-lab) | Stratified holdout, train-only CV and baseline comparison |
-| [Digits Linear Baseline](https://github.com/MoustafaMZaalouk/digits-linear-baseline) | Linear image classification and confusion analysis |
-| [Support Intent Baseline](https://github.com/MoustafaMZaalouk/support-intent-baseline) | TF-IDF text intent classification on a tiny authored corpus |
-| [Evidence Retrieval Lab](https://github.com/MoustafaMZaalouk/evidence-retrieval-lab) | Lexical retrieval, ranking metrics and abstention, no LLM |
-| [Rolling Forecast Lab](https://github.com/MoustafaMZaalouk/rolling-forecast-lab) | Chronological one-step-ahead forecasting backtests |
-| [Sensor Anomaly Lab](https://github.com/MoustafaMZaalouk/sensor-anomaly-lab) | Normal-only fitting with a separate threshold-validation set |
-| [Implicit Recommendation Lab](https://github.com/MoustafaMZaalouk/implicit-recommendation-lab) | Held-out positive recommendation and catalog coverage |
-| [Probability Calibration Lab](https://github.com/MoustafaMZaalouk/probability-calibration-lab) | Separate calibration split, Brier score and log loss |
-| [Feature Drift Monitor](https://github.com/MoustafaMZaalouk/feature-drift-monitor) | Reference-fitted PSI bins and descriptive KS statistics |
-| [Bandit Policy Simulator](https://github.com/MoustafaMZaalouk/bandit-policy-simulator) | Repeated-seed epsilon-greedy and UCB1 simulation |
+<details>
+<summary>Full list by area</summary>
 
-## How I present results
+| Area | What I use |
+| :-- | :-- |
+| **Evaluation** | bootstrap confidence intervals, temporal and per-user splits, PR-AUC, MRR@10, calibration, pytest |
+| **Modelling** | PyTorch, scikit-learn, LightGBM, sentence-transformers, ONNX |
+| **Retrieval and agents** | BM25, dense retrieval, FastAPI, tool-call auditing |
+| **On the device** | JavaScript in the browser, Android, on-device OCR, GitHub Pages |
+| **Delivery** | Python, Git, GitHub Actions on 3.10 to 3.12 |
 
-A measured number needs its dataset, split and limitations beside it. A local test pass is not a hosted CI pass. A benchmark result is not a production claim. AI assistance is disclosed rather than hidden.
+</details>
 
-## Connect
+## Recognition
 
-Email: [mmkz912002@gmail.com](mailto:mmkz912002@gmail.com). Interested in junior ML engineering and applied machine learning opportunities.
+- Presented TITAN Virtual Partner to Egypt's Prime Minister, Dr. Moustafa Madbouly, and the Minister of Communication, Dr. Amr Talaat
+- 2nd place, Intra-Africa AI Challenge, hosted at Pharos University
+- 2nd place, PUA Olympiad, for innovation and technical creativity
+- Research paper presented at the IEEE conference at AASTMT
+
+B.Sc. in Computer Science and Artificial Intelligence, Pharos University, 2025. MSc in Information Technology, Alexandria University.
+
+Working on Arabic NLP, evaluation or on-device ML? [Email me](mailto:mmkz912002@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/moustafa-zaalouk-42b072234/).
+
+<img src="assets/art-footer.svg" width="100%" alt="">
