@@ -74,11 +74,11 @@ Arabic is the default in what I build, not an afterthought. Text runs right to l
 
 All of it is educational or personal code, with AI assistance disclosed in each README. No client work, and no production claims.
 
-## Built with Philopater Hany
+## Built with my team
 
 <img src="assets/art-shared.svg" width="100%" alt="Two teams of nodes meeting in the middle">
 
-Ten projects I built with [Philopater Hany](https://github.com/FiloHany). The code lives on his account, so every link below goes to his repository.
+Ten projects I built with my team, from chat apps and detectors to a cardiac ultrasound pipeline. Each card links to its repository.
 
 <table>
   <tr>
