@@ -139,6 +139,247 @@ Ten projects I built with my team, from chat apps and detectors to a cardiac ult
   </tr>
 </table>
 
+## More projects
+
+Everything else on the account, in the same shape: what it does, what it was measured with, and what it does not claim.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/bandit-policy-simulator"><img src="assets/card-bandit-policy-simulator.svg" width="100%" alt="Three bandit policies compared by reward over repeated runs"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/bandit-policy-simulator">bandit-policy-simulator</a></h3>
+      <p>Three bandit policies on the same repeated Bernoulli draws: random, epsilon-greedy and UCB1. Rewards and pseudo-regret are plotted, and the limits of the simulation are written down.</p>
+      <p><code>bandits</code> <code>simulation</code> <code>python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/bank-marketing-data-mining"><img src="assets/card-bank-marketing-data-mining.svg" width="100%" alt="A confusion matrix from the data-mining course project"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/bank-marketing-data-mining">bank-marketing-data-mining</a></h3>
+      <p>The data-mining course project: predicting term-deposit subscription from the UCI Bank Marketing data with a decision tree, a neural network, K-Means and Apriori rules.</p>
+      <p><code>notebook</code> <code>data mining</code> <code>UCI</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/banking77-finetune-ladder"><img src="assets/card-banking77-finetune-ladder.svg" width="100%" alt="Accuracy climbing the fine-tuning ladder"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/banking77-finetune-ladder">banking77-finetune-ladder</a></h3>
+      <p>BANKING77 intent classification, climbing from TF-IDF to a frozen MiniLM, SetFit few-shot and full fine-tuning. One shared evaluation, an honest CPU budget, no production claims.</p>
+      <p><code>fine-tuning</code> <code>SetFit</code> <code>NLP</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/bean-leaf-transfer-learning"><img src="assets/card-bean-leaf-transfer-learning.svg" width="100%" alt="A leaf image with the model's attention drawn on it"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/bean-leaf-transfer-learning">bean-leaf-transfer-learning</a></h3>
+      <p>Bean-leaf classification from colour baselines up to a frozen ResNet-18 and limited fine-tuning. Confidence intervals, Grad-CAM and a written failure analysis.</p>
+      <p><code>PyTorch</code> <code>transfer learning</code> <code>Grad-CAM</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/bike-demand-backtesting"><img src="assets/card-bike-demand-backtesting.svg" width="100%" alt="Daily demand against a rolling-origin forecast"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/bike-demand-backtesting">bike-demand-backtesting</a></h3>
+      <p>Real UCI daily bike demand with rolling-origin 1-day and 7-day forecasts against persistence and seasonal baselines. LightGBM intervals, leakage tests and reproducible plots.</p>
+      <p><code>LightGBM</code> <code>backtesting</code> <code>time series</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/credit-default-fairness-audit"><img src="assets/card-credit-default-fairness-audit.svg" width="100%" alt="Error-rate gaps between groups"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/credit-default-fairness-audit">credit-default-fairness-audit</a></h3>
+      <p>An audit of a credit-default classifier on UCI data: ranking quality plus error-rate gaps by sex and age. Not a lending product, and not client work.</p>
+      <p><code>fairness</code> <code>credit risk</code> <code>scikit-learn</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/crop-recommendation-classifier"><img src="assets/card-crop-recommendation-classifier.svg" width="100%" alt="A confusion matrix across crop classes"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/crop-recommendation-classifier">crop-recommendation-classifier</a></h3>
+      <p>Crop recommendation from soil and weather readings: kNN, logistic regression and random forest, cross-validated. Educational, with the comparison left as it came out.</p>
+      <p><code>scikit-learn</code> <code>tabular</code> <code>classification</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/diabetes-keras-baseline"><img src="assets/card-diabetes-keras-baseline.svg" width="100%" alt="A model comparison where the baseline holds"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/diabetes-keras-baseline">diabetes-keras-baseline</a></h3>
+      <p>A Keras network against logistic regression on the Pima diabetes data, with proper cross-validation. The network does not beat the baseline, and the README says so.</p>
+      <p><code>Keras</code> <code>classification</code> <code>negative result</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/digits-linear-baseline"><img src="assets/card-digits-linear-baseline.svg" width="100%" alt="A confusion matrix for the digit classifier"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/digits-linear-baseline">digits-linear-baseline</a></h3>
+      <p>Logistic regression on the sklearn digits: a stratified holdout, a majority baseline and a confusion analysis. Small, and honest about being small.</p>
+      <p><code>scikit-learn</code> <code>classification</code> <code>baseline</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/drift-monitor-retraining-pipeline"><img src="assets/card-drift-monitor-retraining-pipeline.svg" width="100%" alt="A reference distribution and a shifted live one"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/drift-monitor-retraining-pipeline">drift-monitor-retraining-pipeline</a></h3>
+      <p>A simulated production replay on real UCI data: drift alerts frozen on validation, delayed-label retraining, planted drift. It includes the cases where retraining made things worse.</p>
+      <p><code>drift</code> <code>retraining</code> <code>MLOps</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/electricity-load-forecast"><img src="assets/card-electricity-load-forecast.svg" width="100%" alt="Household load against a day-ahead forecast"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/electricity-load-forecast">electricity-load-forecast</a></h3>
+      <p>A day-ahead forecast of one household's electricity use: seasonal baselines against LightGBM with a rolling backtest. Not a production forecasting system.</p>
+      <p><code>LightGBM</code> <code>forecasting</code> <code>backtest</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/evidence-retrieval-lab"><img src="assets/card-evidence-retrieval-lab.svg" width="100%" alt="Retrieved documents ranked by score"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/evidence-retrieval-lab">evidence-retrieval-lab</a></h3>
+      <p>TF-IDF retrieval over 12 authored documents, scored with Recall and MRR, plus a simple abstention rule. A lexical baseline, not an LLM and not production RAG.</p>
+      <p><code>TF-IDF</code> <code>retrieval</code> <code>MRR</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/feature-drift-monitor"><img src="assets/card-feature-drift-monitor.svg" width="100%" alt="Two distributions compared feature by feature"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/feature-drift-monitor">feature-drift-monitor</a></h3>
+      <p>PSI and KS comparisons against a reference fit, on controlled synthetic shifts. Descriptive drift statistics, not proof that a model degraded.</p>
+      <p><code>PSI</code> <code>KS</code> <code>monitoring</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/fraud-anomaly-detection"><img src="assets/card-fraud-anomaly-detection.svg" width="100%" alt="Outliers picked out inside an alert budget"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/fraud-anomaly-detection">fraud-anomaly-detection</a></h3>
+      <p>Unsupervised and supervised credit-card fraud detection compared on a chronological split, scored by PR-AUC against an alert budget. Not a fraud product.</p>
+      <p><code>PR-AUC</code> <code>anomaly</code> <code>scikit-learn</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/hotel-cancellation-prediction"><img src="assets/card-hotel-cancellation-prediction.svg" width="100%" alt="A confusion matrix for cancellation prediction"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/hotel-cancellation-prediction">hotel-cancellation-prediction</a></h3>
+      <p>Hotel booking cancellations: logistic regression against gradient boosting on a time-based split. Educational, with the split that matters kept honest.</p>
+      <p><code>gradient boosting</code> <code>classification</code> <code>UCI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/housing-price-explainability"><img src="assets/card-housing-price-explainability.svg" width="100%" alt="Features ranked by permutation importance"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/housing-price-explainability">housing-price-explainability</a></h3>
+      <p>California housing with random against geographic cross-validation, permutation importance and prediction intervals. A study, not a valuation tool.</p>
+      <p><code>permutation importance</code> <code>regression</code> <code>intervals</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/implicit-recommendation-lab"><img src="assets/card-implicit-recommendation-lab.svg" width="100%" alt="Recommended items ranked by score"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/implicit-recommendation-lab">implicit-recommendation-lab</a></h3>
+      <p>Item-based recommendations against popularity on synthetic interactions, scored on held-out positives with NDCG, recall and catalog coverage.</p>
+      <p><code>recommenders</code> <code>NDCG</code> <code>coverage</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/news-topic-clustering"><img src="assets/card-news-topic-clustering.svg" width="100%" alt="Documents grouping into topics"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/news-topic-clustering">news-topic-clustering</a></h3>
+      <p>TF-IDF k-means against NMF topic clustering on 20 Newsgroups, with stability checks and cluster inspection. Not a product.</p>
+      <p><code>k-means</code> <code>NMF</code> <code>clustering</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/oxford-pet-unet-segmentation"><img src="assets/card-oxford-pet-unet-segmentation.svg" width="100%" alt="A pet photo with the predicted mask on it"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/oxford-pet-unet-segmentation">oxford-pet-unet-segmentation</a></h3>
+      <p>A CPU-trained U-Net on Oxford-IIIT Pet against a frozen-feature baseline, with bootstrap intervals and resumable training. CI runs on synthetic data, with no production claims.</p>
+      <p><code>U-Net</code> <code>segmentation</code> <code>bootstrap</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/probability-calibration-lab"><img src="assets/card-probability-calibration-lab.svg" width="100%" alt="Predicted probabilities against what actually happened"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/probability-calibration-lab">probability-calibration-lab</a></h3>
+      <p>Random-forest probability calibration with separate train, calibration and test splits, scored by Brier, log loss and ECE on synthetic data.</p>
+      <p><code>calibration</code> <code>ECE</code> <code>Brier</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/purchase-intent-calibration"><img src="assets/card-purchase-intent-calibration.svg" width="100%" alt="Calibration on real shopping sessions"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/purchase-intent-calibration">purchase-intent-calibration</a></h3>
+      <p>Real UCI shopping sessions: temporal classification, probability calibration and a leakage-aware look at PageValues. 52 tests and reproducible plots.</p>
+      <p><code>calibration</code> <code>classification</code> <code>UCI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/rolling-forecast-lab"><img src="assets/card-rolling-forecast-lab.svg" width="100%" alt="One-step-ahead forecasts against baselines"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/rolling-forecast-lab">rolling-forecast-lab</a></h3>
+      <p>Chronological one-step-ahead Ridge backtests against last-value and weekly baselines on a synthetic series. Small and fully reproducible.</p>
+      <p><code>Ridge</code> <code>backtest</code> <code>baselines</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/sensor-anomaly-lab"><img src="assets/card-sensor-anomaly-lab.svg" width="100%" alt="Normal-only training against a shifted window"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/sensor-anomaly-lab">sensor-anomaly-lab</a></h3>
+      <p>An Isolation Forest trained on normal readings only, with an independent threshold-validation set. A synthetic benchmark, not deployed monitoring.</p>
+      <p><code>Isolation Forest</code> <code>anomaly</code> <code>thresholds</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/sentence-polarity-baselines"><img src="assets/card-sentence-polarity-baselines.svg" width="100%" alt="Linear classifiers compared on sentence polarity"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/sentence-polarity-baselines">sentence-polarity-baselines</a></h3>
+      <p>Linear text classifiers on the Pang and Lee sentence polarity data: accuracy, calibration and an error analysis. Not production or client work.</p>
+      <p><code>text classification</code> <code>calibration</code> <code>NLP</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/sheep-counter"><img src="assets/card-sheep-counter.svg" width="100%" alt="Animals detected as they cross a line"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/sheep-counter">sheep-counter</a></h3>
+      <p>Detection, tracking and counting of animals crossing a virtual line, with YOLO26 and BoT-SORT. ID recovery, camera motion compensation and clip-cut handling.</p>
+      <p><code>YOLO</code> <code>tracking</code> <code>counting</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/sketch2ride"><img src="assets/card-sketch2ride.svg" width="100%" alt="A hand drawing turned into a shaded vehicle"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/sketch2ride">sketch2ride</a></h3>
+      <p>Draw a vehicle by hand and get a shaded cartoon one back. Pure pixel maths in the browser, no libraries and no model.</p>
+      <p><code>JavaScript</code> <code>canvas</code> <code>no libraries</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/spotter-freight-rate-prediction"><img src="assets/card-spotter-freight-rate-prediction.svg" width="100%" alt="Freight rates against a time-based model"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/spotter-freight-rate-prediction">spotter-freight-rate-prediction</a></h3>
+      <p>A freight-rate assessment with a time-based evaluation, LightGBM against baselines and an error analysis. Input data excluded; retrospective results and limits documented.</p>
+      <p><code>LightGBM</code> <code>regression</code> <code>error analysis</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/support-intent-baseline"><img src="assets/card-support-intent-baseline.svg" width="100%" alt="A small intent classifier's confusion matrix"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/support-intent-baseline">support-intent-baseline</a></h3>
+      <p>TF-IDF support-intent classification on 30 authored training sentences and 12 test sentences. A tiny baseline, not real customer performance.</p>
+      <p><code>TF-IDF</code> <code>intents</code> <code>tiny baseline</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/tictactoe-minimax"><img src="assets/card-tictactoe-minimax.svg" width="100%" alt="The game tree a minimax player searches"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/tictactoe-minimax">tictactoe-minimax</a></h3>
+      <p>Console tic-tac-toe against a minimax player, with an exhaustive test that walks all 782 human move sequences.</p>
+      <p><code>minimax</code> <code>exhaustive test</code> <code>python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/unet-image-steganography-experiment"><img src="assets/card-unet-image-steganography-experiment.svg" width="100%" alt="One image hidden inside another"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/unet-image-steganography-experiment">unet-image-steganography-experiment</a></h3>
+      <p>A coursework experiment hiding one image inside another with U-Net style networks on UCF101 frames. The result is weak, PSNR 23.47 dB, and the README says so.</p>
+      <p><code>U-Net</code> <code>steganography</code> <code>coursework</code></p>
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MoustafaMZaalouk/wine-classification-lab"><img src="assets/card-wine-classification-lab.svg" width="100%" alt="A confusion matrix across wine classes"></a>
+      <h3><a href="https://github.com/MoustafaMZaalouk/wine-classification-lab">wine-classification-lab</a></h3>
+      <p>Wine classification with train-only stratified cross-validation, majority, logistic and forest comparisons, and a 45-row holdout.</p>
+      <p><code>scikit-learn</code> <code>classification</code> <code>holdout</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
 ## Tools
 
 <img src="assets/art-tools.svg" width="100%" alt="The tools I work with, listed in full below">
