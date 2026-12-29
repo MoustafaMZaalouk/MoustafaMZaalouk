@@ -1,4 +1,4 @@
-<img src="assets/hero-dark.svg" width="100%" alt="Moustafa Zaalouk, machine learning engineer in Alexandria. I build retrieval and evaluation systems, on-device tools and honest baselines.">
+<img src="assets/hero-dark.svg?v=2" width="100%" alt="Moustafa Zaalouk, machine learning engineer in Alexandria. I build retrieval and evaluation systems, on-device tools and honest baselines.">
 
 <p>
   <a href="https://www.linkedin.com/in/moustafa-zaalouk-42b072234/"><img src="assets/gold-linkedin.svg" height="36" alt="LinkedIn"></a>
@@ -411,3 +411,4 @@ B.Sc. in Computer Science and Artificial Intelligence, Pharos University, 2025. 
 Working on Arabic NLP, evaluation or on-device ML? [Email me](mailto:mmkz912002@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/moustafa-zaalouk-42b072234/).
 
 <img src="assets/art-footer.svg" width="100%" alt="">
+
